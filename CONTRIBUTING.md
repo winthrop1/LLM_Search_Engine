@@ -8,7 +8,7 @@ Thank you for your interest in contributing to this project! This guide will hel
 2. **Clone your fork** locally:
    ```bash
    git clone https://github.com/winthrop1/LLM_Search_Engine.git
-   cd semantic_llm
+   cd LLM_Search_Engine
    ```
 3. **Create a virtual environment**:
    ```bash
