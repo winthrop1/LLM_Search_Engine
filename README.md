@@ -28,7 +28,7 @@ An advanced semantic search engine that combines semantic search with keyword ma
 ```bash
 # Clone the repository
 git clone https://github.com/winthrop1/LLM_Search_Engine
-cd semantic_llm
+cd LLM_Search_Engine
 
 # Install Python dependencies
 pip install -r requirements.txt
