@@ -1,6 +1,8 @@
-# Enhanced Semantic Document Search Engine
+# LLM Search Engine
 
-An advanced semantic search engine that combines semantic search with keyword matching, supports multiple document formats, includes OCR capabilities, and provides conversational AI features. The system uses FAISS for vector storage, LangChain for document processing, and supports multiple LLM providers (OpenAI, Claude, Gemini, xAI).
+Search your own documents by meaning, not just keywords, then ask questions about them. It reads PDF, Word, PowerPoint, Excel, HTML, text and scanned pages, and runs on your computer.
+
+Built with Python, FAISS, LangChain and Tesseract OCR. Run it: `pip install -r requirements.txt`, add your files to `data/`, then `python main.py`. Full steps are in Quick Start below.
 
 ## Features
 
